@@ -1,0 +1,11 @@
+{
+  "originals": 984,
+  "confirmed": 508,
+  "missed": 67,
+  "detected": 441,
+  "false_positives": 16,
+  "recall": 0.8681102362204725,
+  "fpr": 0.016260162601626018,
+  "upper95_fpr": 0.02459205555591023,
+  "threshold": 0.3991591185331345
+}

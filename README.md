@@ -2,7 +2,13 @@
 
 This project tests whether a visual detector can flag a single AI-edited digit in the total of a real receipt while keeping false alerts below 5%. The experiments pair each original with an edited copy, check the intended change with OCR and evaluate on receipts and generators held out from detector training. The detector receives a previously located amount field.
 
-## Latest paired benchmark
+## Local TruFor detection on real receipts
+
+The frozen detector uses the pretrained TruFor localization map on the amount and surrounding paper. It scores the difference between the most suspicious digit and the median digit. In a two-cohort CORU evaluation with a held-out neural glyph generator, it detected **441 of 508 OCR-confirmed single-digit edits (86.81%)** and flagged **16 of 984 authentic receipts (1.63%)**. All originals contributed to the false-positive rate. Confirmation required both the original and intended edited total to match OCR. [Frozen evaluation](artifacts/trufor-frozen.json)
+
+A separate paired test evaluated an extra 2× view for small digits using a different generator. Both thresholds were fixed before scoring. Of **172 confirmed edits**, the original view missed **20** and the two-view detector missed **16** (156 detected, **90.70%**). False alerts rose from **5/327 (1.53%)** to **6/327 (1.83%)**. The four extra detections and one extra false alert measure the change on the same receipts. The larger evaluation above concerns the original view only. [Paired evaluation](artifacts/trufor-zoom.json) · [Thresholds](artifacts/trufor-thresholds.json)
+
+## Earlier paired benchmark
 
 Of 511 new CORU receipts, 361 edits met the OCR confirmation criterion. The frozen visual model missed 57 of those edits and flagged 21 original receipts (4.11%). Adding payment reconciliation alone reduced misses to 52 and raised false alerts to 26 (5.09%). Comparing digits with examples printed in the item lines reduced misses to 55 and raised false alerts to 30 (5.87%). Only the baseline met the observed false-alert target on this cohort.
 
