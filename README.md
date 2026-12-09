@@ -8,6 +8,30 @@ The frozen detector uses the pretrained TruFor localization map on the amount an
 
 A separate paired test evaluated an extra 2× view for small digits using a different generator. Both thresholds were fixed before scoring. Of **172 confirmed edits**, the original view missed **20** and the two-view detector missed **16** (156 detected, **90.70%**). False alerts rose from **5/327 (1.53%)** to **6/327 (1.83%)**. The four extra detections and one extra false alert measure the change on the same receipts. The larger evaluation above concerns the original view only. [Paired evaluation](artifacts/trufor-zoom.json) · [Thresholds](artifacts/trufor-thresholds.json)
 
+### Run the frozen two-view detector
+
+Use the native view plus the 2× view as the reference implementation. The model expects an RGB crop containing the total and up to 80 pixels of surrounding paper on each side, at native resolution. Supply the field and individual digit boxes in **context-image coordinates**, as integer rectangles `[left, top, right, bottom]` with exclusive right and bottom edges. Digit boxes exclude punctuation.
+
+Install NumPy 2.x, Pillow, PyTorch (tested with 2.11), torchvision, timm and yacs. Obtain [the official TruFor implementation and weights](https://github.com/grip-unina/TruFor/tree/ae54475df6f41a491d7615100feb19263dec13f7/test_docker) separately under the upstream license.
+
+```sh
+python trufor_receipt.py context.png geometry.json --upstream /path/to/TruFor --weights /path/to/trufor.pth.tar
+```
+
+Example geometry: `{"field":[10,10,56,30],"digits":[[11,11,20,29],[24,11,33,29],[44,11,55,29]]}`. The JSON output contains both scores, the native-only alert and the final two-view decision (`review`). The frozen thresholds are in [artifacts/trufor-thresholds.json](artifacts/trufor-thresholds.json).
+
+For paired evaluation, run `python evaluate_trufor_pairs.py pairs.json --upstream /path/to/TruFor --weights /path/to/trufor.pth.tar --device cuda`. Supply a JSON array with one row per distinct original. Each row contains the same geometry fields plus `original` and `edited` image paths relative to the manifest and a boolean `confirmed`. Establish confirmation independently by reading both totals with OCR. All originals enter the false-positive denominator.
+
+### External two-view results
+
+| Cohort | Confirmed edits missed | False alerts on originals |
+| --- | ---: | ---: |
+| CORD-v2 | 138/467 | 29/915 (3.17%) |
+| Russian receipts | 65/66 | 37/603 (6.14%) |
+| Japanese receipts | 2/19 | 1/29 (3.45%) |
+
+These cohorts use single-digit generated edits with exact OCR confirmation. Performance varies by dataset and generator. The Russian cohort exceeded the 5% false-alert target. A later texture variant missed all 66 confirmed Russian edits despite reducing false alerts. The Japanese cohort was small. [External measurements](artifacts/trufor-external.json)
+
 ## Earlier paired benchmark
 
 Of 511 new CORU receipts, 361 edits met the OCR confirmation criterion. The frozen visual model missed 57 of those edits and flagged 21 original receipts (4.11%). Adding payment reconciliation alone reduced misses to 52 and raised false alerts to 26 (5.09%). Comparing digits with examples printed in the item lines reduced misses to 55 and raised false alerts to 30 (5.87%). Only the baseline met the observed false-alert target on this cohort.

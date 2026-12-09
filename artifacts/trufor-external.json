@@ -1,0 +1,26 @@
+{
+  "cord": {
+    "n": 915,
+    "confirmed": 467,
+    "baseline": {
+      "missed": 237,
+      "fp": 19
+    },
+    "zoom": {
+      "missed": 138,
+      "fp": 29
+    }
+  },
+  "russia": {
+    "originals": 603,
+    "confirmed": 66,
+    "missed": 65,
+    "false_positives": 37
+  },
+  "japan": {
+    "originals": 29,
+    "confirmed": 19,
+    "missed": 2,
+    "false_positives": 1
+  }
+}
