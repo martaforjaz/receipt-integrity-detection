@@ -1,0 +1,31 @@
+{
+  "diagnosis": {
+    "detected": {
+      "n": 166,
+      "median_area_px": 140.0,
+      "median_contrast_sd": 36.06204091102454,
+      "median_vertical_gradient": 15.795814043209877,
+      "median_relative_area": 1.0
+    },
+    "missed": {
+      "n": 84,
+      "median_area_px": 213.0,
+      "median_contrast_sd": 35.61418854345223,
+      "median_vertical_gradient": 16.008095238095237,
+      "median_relative_area": 1.0
+    }
+  },
+  "calibration": 645,
+  "threshold": 0.592152545575078,
+  "test": 191,
+  "previous": {
+    "false_alerts": 10,
+    "detected": 150,
+    "missed": 41
+  },
+  "revised": {
+    "false_alerts": 21,
+    "detected": 178,
+    "missed": 13
+  }
+}

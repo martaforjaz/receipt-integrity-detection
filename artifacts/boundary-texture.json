@@ -1,0 +1,30 @@
+{
+  "calibration": 22,
+  "threshold": 0.5465271818152424,
+  "all": {
+    "n": 105,
+    "prior": {
+      "missed": 24,
+      "false_positives": 0,
+      "upper95": 0.028127624003676396
+    },
+    "revised": {
+      "missed": 2,
+      "false_positives": 0,
+      "upper95": 0.028127624003676396
+    }
+  },
+  "confirmed": {
+    "n": 55,
+    "prior": {
+      "missed": 12,
+      "false_positives": 0,
+      "upper95": 0.053011054951253765
+    },
+    "revised": {
+      "missed": 1,
+      "false_positives": 0,
+      "upper95": 0.053011054951253765
+    }
+  }
+}

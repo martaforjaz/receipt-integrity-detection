@@ -1,0 +1,23 @@
+{
+  "n": 511,
+  "confirmed": 361,
+  "shape_threshold": 0.3941846152021559,
+  "base_threshold": 0.5465271818152424,
+  "base": {
+    "missed": 57,
+    "fp": 21,
+    "upper95": 0.05864194412165891
+  },
+  "payment": {
+    "missed": 52,
+    "fp": 26,
+    "upper95": 0.06990009576435961
+  },
+  "shape": {
+    "missed": 55,
+    "fp": 30,
+    "upper95": 0.07879034719551392
+  },
+  "pay_available_confirmed": 26,
+  "shape_available_confirmed": 146
+}

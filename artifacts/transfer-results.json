@@ -1,0 +1,16 @@
+{
+  "training": 112,
+  "calibration": 100,
+  "cutoff": 0.7907179646568094,
+  "test": 314,
+  "prior": {
+    "false_alerts": 0,
+    "detected": 32,
+    "missed": 282
+  },
+  "revised": {
+    "false_alerts": 0,
+    "detected": 194,
+    "missed": 120
+  }
+}

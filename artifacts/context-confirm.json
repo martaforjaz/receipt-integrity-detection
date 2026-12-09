@@ -1,0 +1,13 @@
+{
+  "n": 22,
+  "clean_calibration": 55,
+  "threshold": 0.8149375495788204,
+  "prior": {
+    "missed": 3,
+    "false_positive": 0
+  },
+  "revised": {
+    "missed": 3,
+    "false_positive": 0
+  }
+}

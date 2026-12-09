@@ -1,0 +1,17 @@
+{
+  "train": 91,
+  "validation": 66,
+  "validation_fp": 1,
+  "fresh_before_segmentation": 308,
+  "test": 91,
+  "merchants": 27,
+  "threshold": 0.7238528138528135,
+  "previous": {
+    "fp": 3,
+    "tp": 4
+  },
+  "revised": {
+    "fp": 4,
+    "tp": 8
+  }
+}

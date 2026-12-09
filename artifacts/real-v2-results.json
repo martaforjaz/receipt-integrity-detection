@@ -1,0 +1,35 @@
+{
+  "fit": 184,
+  "calibration": 77,
+  "calibration_false": 3,
+  "test": 185,
+  "test_merchants": 137,
+  "threshold": 0.276875,
+  "old": {
+    "clean": 185,
+    "edited": 185,
+    "true_alerts": 163,
+    "false_alerts": 130,
+    "sensitivity": 0.8810810810810811,
+    "false_positive_rate": 0.7027027027027027,
+    "auc": 0.6080642804967129
+  },
+  "new": {
+    "clean": 185,
+    "edited": 185,
+    "true_alerts": 185,
+    "false_alerts": 19,
+    "sensitivity": 1.0,
+    "false_positive_rate": 0.10270270270270271,
+    "auc": 0.9921110299488678
+  },
+  "jpeg70": {
+    "clean": 185,
+    "edited": 185,
+    "true_alerts": 184,
+    "false_alerts": 24,
+    "sensitivity": 0.9945945945945946,
+    "false_positive_rate": 0.12972972972972974,
+    "auc": 0.9781154127100073
+  }
+}

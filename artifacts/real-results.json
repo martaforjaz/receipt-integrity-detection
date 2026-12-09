@@ -1,0 +1,23 @@
+{
+  "total_rows": 347,
+  "unique_eligible": 275,
+  "threshold": 0.3918787718942024,
+  "neural": {
+    "clean": 275,
+    "edited": 275,
+    "true_alerts": 238,
+    "false_alerts": 183,
+    "sensitivity": 0.8654545454545455,
+    "false_positive_rate": 0.6654545454545454,
+    "auc": 0.6005421487603306
+  },
+  "typeset": {
+    "clean": 275,
+    "edited": 275,
+    "true_alerts": 224,
+    "false_alerts": 183,
+    "sensitivity": 0.8145454545454546,
+    "false_positive_rate": 0.6654545454545454,
+    "auc": 0.6032528925619834
+  }
+}

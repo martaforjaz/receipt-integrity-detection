@@ -1,0 +1,30 @@
+{
+  "calibration": 105,
+  "threshold": 0.5458092135651752,
+  "all": {
+    "n": 154,
+    "old": {
+      "missed": 68,
+      "false_positives": 0,
+      "fpr_upper_95": 0.019264822039886987
+    },
+    "new": {
+      "missed": 38,
+      "false_positives": 5,
+      "fpr_upper_95": 0.06705031085654412
+    }
+  },
+  "confirmed": {
+    "n": 110,
+    "old": {
+      "missed": 52,
+      "false_positives": 0,
+      "fpr_upper_95": 0.02686643000626772
+    },
+    "new": {
+      "missed": 31,
+      "false_positives": 2,
+      "fpr_upper_95": 0.05612708514646989
+    }
+  }
+}

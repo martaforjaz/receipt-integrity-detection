@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+tmp/
+.venv/
+artifacts/real-crops.png
+artifacts/frozen-audit-preview.png

@@ -1,0 +1,49 @@
+{
+  "originals": 800,
+  "confirmed": 333,
+  "missed": 66,
+  "detected": 267,
+  "false_positives": 26,
+  "false_positive_upper95": 0.04481076818595266,
+  "missed_ci95": [
+    0.15673182897482926,
+    0.24512586267454498
+  ],
+  "all_attempts_below_cut": 125,
+  "same_digit_attempts": 200,
+  "same_digit_confirmed": 94,
+  "same_digit_alerts": 71,
+  "threshold": 0.5465271818152424,
+  "model_sha256": {
+    "transfer-digit.joblib": "1014ff0c9bb41b461ef71e3da16f903931da1cdbb973f06fa0534491c77ab39e",
+    "loop-rescue.joblib": "af096ba8fec4782a8a105ce16a7ad46f48b2cf5dc01466da3e09949e187a4c18",
+    "profile-transfer.joblib": "f2e9dbc76c9fd99f9b58f50449e35c799d64df46580cd036bf121796e0845f95",
+    "native-texture.joblib": "27b5d9d8e6d4254e85f2eb8c23e48a64b5e5f36f88127aad1516cb6d8aee4497",
+    "boundary-texture.joblib": "844013fa0c562176452c4180ffe4c2932814b0d894b2126d103e59b9443c3371"
+  },
+  "manifest_sha256": "0cd34bd09a7118e1bab9c37fcde7206b1731d3e73c20b6403597df92b3f13f42",
+  "generator": "FontDiffuser",
+  "generator_code_revision": "7b28ce9c3b357f4fb23296622f458cf169803539",
+  "generator_weight_revision": "7bd89f3932f30e0b0062b4ba852a4270a20fd0e4",
+  "generator_sha256": {
+    "content_encoder.pth": "e5b52582473579031bd0f935abbb9a3e5cb3727dccc25e75f77d1f41d3cbb3ff",
+    "style_encoder.pth": "82eb56abc37ebf7e662d1141a45d8a54ad4bc0ee8aa749c4bb7bc7bddb6cca46",
+    "unet.pth": "6bde1920ac8d843edbfffa6e6befedc5da39f753b927ce272cfc85cf99dcbfdb"
+  },
+  "source": "abdoelsayed/CORU Receipt/train",
+  "source_revision": "b032b74f26346da8c4c090d37079b51adbadcb6d",
+  "batch_size": 8,
+  "num_inference_steps": 20,
+  "content_font_sha256": "edfbd22a3d088fc2f5d7c79b8c9c732df6dc878a60f0a80be0f92a3c7a634404",
+  "checksum_replayed_originals": 12,
+  "second_reader": {
+    "name": "en_PP-OCRv4",
+    "reproduced": 800,
+    "model_sha256": "390bd7b0f8a0becc8d9a0c1021ddbf28c917486ad9940652ebe271e396632575",
+    "dictionary_sha256": "5662df9d2d03f0e8ca0d3b0649d6acbab904b6a14b3d3521463c71c37c668ce3",
+    "independently_confirmed": 513,
+    "missed_on_independently_confirmed": 96,
+    "confirmed_by_both": 280,
+    "missed_on_both": 60
+  }
+}

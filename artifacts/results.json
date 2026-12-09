@@ -1,0 +1,42 @@
+{
+  "pca_generated_digits": {
+    "logistic": {
+      "clean": 80,
+      "edited": 80,
+      "true_alerts": 78,
+      "false_alerts": 5,
+      "sensitivity": 0.975,
+      "false_positive_rate": 0.0625,
+      "auc": 0.995625
+    },
+    "ink_density": {
+      "clean": 80,
+      "edited": 80,
+      "true_alerts": 58,
+      "false_alerts": 9,
+      "sensitivity": 0.725,
+      "false_positive_rate": 0.1125,
+      "auc": 0.92875
+    }
+  },
+  "unseen_font_edit": {
+    "logistic": {
+      "clean": 80,
+      "edited": 80,
+      "true_alerts": 7,
+      "false_alerts": 5,
+      "sensitivity": 0.0875,
+      "false_positive_rate": 0.0625,
+      "auc": 0.53046875
+    },
+    "ink_density": {
+      "clean": 80,
+      "edited": 80,
+      "true_alerts": 36,
+      "false_alerts": 9,
+      "sensitivity": 0.45,
+      "false_positive_rate": 0.1125,
+      "auc": 0.787734375
+    }
+  }
+}

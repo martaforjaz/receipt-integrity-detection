@@ -1,0 +1,17 @@
+{
+  "threshold": 0.7740674915919645,
+  "calibration_count": 645,
+  "calibration_alerts": 22,
+  "previous": 0.7907179646568094,
+  "test_count": 250,
+  "baseline": {
+    "false_alerts": 4,
+    "detected": 160,
+    "missed": 90
+  },
+  "revised": {
+    "false_alerts": 7,
+    "detected": 166,
+    "missed": 84
+  }
+}

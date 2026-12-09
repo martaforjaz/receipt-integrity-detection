@@ -1,0 +1,14 @@
+{
+  "test": 149,
+  "fresh_calibration": 41,
+  "wild_calibration": 645,
+  "cutoff": 0.6843411408563199,
+  "prior": {
+    "missed": 52,
+    "false_alerts": 0
+  },
+  "revised": {
+    "missed": 3,
+    "false_alerts": 5
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "cord_calibration": 526,
+  "wild_calibration": 191,
+  "threshold": 0.8909806142256359,
+  "test": 141,
+  "previous": {
+    "false_alerts": 3,
+    "detected": 110,
+    "missed": 31
+  },
+  "revised": {
+    "false_alerts": 2,
+    "detected": 100,
+    "missed": 41
+  }
+}

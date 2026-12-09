@@ -1,0 +1,17 @@
+{
+  "train": 112,
+  "calibration": 49,
+  "test": 51,
+  "threshold": 0.7068876608524166,
+  "old": {
+    "false_alerts": 6,
+    "detected": 7,
+    "missed": 44
+  },
+  "new": {
+    "false_alerts": 0,
+    "detected": 44,
+    "missed": 7
+  },
+  "unseen_vae_missed": 28
+}

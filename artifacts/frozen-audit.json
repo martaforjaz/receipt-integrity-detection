@@ -1,0 +1,13 @@
+{
+  "test": 180,
+  "missed": 41,
+  "detected": 139,
+  "false_alerts": 2,
+  "cutoff": 0.6843411408563199,
+  "fpr_upper_95_one_sided": 0.034561593218937744,
+  "model_sha256": {
+    "transfer-digit.joblib": "1014ff0c9bb41b461ef71e3da16f903931da1cdbb973f06fa0534491c77ab39e",
+    "loop-rescue.joblib": "af096ba8fec4782a8a105ce16a7ad46f48b2cf5dc01466da3e09949e187a4c18",
+    "profile-transfer.joblib": "f2e9dbc76c9fd99f9b58f50449e35c799d64df46580cd036bf121796e0845f95"
+  }
+}

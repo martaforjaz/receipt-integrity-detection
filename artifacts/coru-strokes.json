@@ -1,0 +1,57 @@
+{
+  "calibration": 105,
+  "thresholds": [
+    0.6843411408563199,
+    0.8149375495788204,
+    0.7536334775022293
+  ],
+  "all_pairs": 230,
+  "all": {
+    "n": 230,
+    "profile": {
+      "missed": 198,
+      "fp": 0,
+      "upper95": 0.012940465700466402,
+      "fours": 23,
+      "missed_fours": 23
+    },
+    "context": {
+      "missed": 218,
+      "fp": 1,
+      "upper95": 0.020458388646288492,
+      "fours": 23,
+      "missed_fours": 23
+    },
+    "new": {
+      "missed": 205,
+      "fp": 1,
+      "upper95": 0.020458388646288492,
+      "fours": 23,
+      "missed_fours": 21
+    }
+  },
+  "ocr_confirmed": {
+    "n": 162,
+    "profile": {
+      "missed": 143,
+      "fp": 0,
+      "upper95": 0.018322243346577737,
+      "fours": 20,
+      "missed_fours": 20
+    },
+    "context": {
+      "missed": 156,
+      "fp": 0,
+      "upper95": 0.018322243346577737,
+      "fours": 20,
+      "missed_fours": 20
+    },
+    "new": {
+      "missed": 147,
+      "fp": 0,
+      "upper95": 0.018322243346577737,
+      "fours": 20,
+      "missed_fours": 18
+    }
+  }
+}
